@@ -2,9 +2,18 @@ import "./styles/Career.css";
 
 const experience = [
   {
-    role: "Head of AI/ML",
+    role: "Software Developer",
+    company: "SimSan Global",
+    period: "Aug 2026 – Present",
+    highlights: [
+      "Architected the clinic operations app on Azure Databricks using PySpark-driven data pipelines and a medallion-style architecture, with Lakebase PostgreSQL providing governed operational storage, staging/production isolation, schema migrations, auditability, and reliable clinic workflow data management",
+      "Integrated Databricks Unity Catalog with PySpark workflows to centralize metadata, enforce data governance and access controls, maintain lineage, and securely manage sensitive clinic data across the application's data assets",
+    ],
+  },
+  {
+    role: "AI/ML Engineer",
     company: "Voicera",
-    period: "Feb 2026 – Present",
+    period: "Feb 2026 – June 2026",
     highlights: [
       "Leading architecture and delivery of Voicera's core multimodal sincerity score engine, an LLM-backed GenAI service that combines audio and video models to quantify speaker credibility, exposed via REST APIs and real-time webhooks for paying customers, including model evaluation, deployment, and monitoring",
       "Architected and deployed a cost-efficient AI stack in Python on GCP containerizing services with Docker and hosting Ollama as an internal VM-hosted LLM endpoint to avoid external API costs while maintaining control over latency and data privacy",

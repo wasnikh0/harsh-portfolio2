@@ -73,10 +73,9 @@ const SocialIcons = () => {
       <a
         className="resume-button"
         href={RESUME_FILE}
-        target="_blank"
-        rel="noopener noreferrer"
+        download="Harsh_Wasnik.pdf"
         data-cursor="disable"
-        aria-label="Open resume"
+        aria-label="Download resume"
       >
         <HoverLinks text="RESUME" />
         <span>

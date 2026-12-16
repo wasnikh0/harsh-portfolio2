@@ -53,7 +53,7 @@
 .what-noTouch:hover,
 .what-content-active {
   min-height: 67%;
-  padding: 40px 50px;
+  padding: 32px 50px;
 }
 
 .what-noTouch:hover ~ .what-content,
@@ -214,6 +214,7 @@
   font-size: 12px;
   letter-spacing: 1px;
   font-family: "Geist", sans-serif;
+  margin-top: 0;
   margin-bottom: 5px;
 }
 @keyframes whatBorders {
@@ -263,7 +264,7 @@
   }
   .what-noTouch:hover,
   .what-content-active {
-    padding: 20px 30px;
+    padding: 12px 30px;
   }
 
   .what-noTouch:hover ~ .what-content,
@@ -273,6 +274,10 @@
   }
   .what-tags {
     font-size: 12px;
+  }
+  /* Keep tags clear of the arrow button */
+  .what-content-flex {
+    padding-right: 20px;
   }
 }
 @media only screen and (max-width: 1400px) {
@@ -303,7 +308,7 @@
   .what-noTouch:hover,
   .what-content-active {
     min-height: 67%;
-    padding: 50px;
+    padding: 32px 50px;
   }
 
   .what-noTouch:hover ~ .what-content,
